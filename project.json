@@ -1,0 +1,23 @@
+{
+  "overview": "CreatorFit is a premium dark-themed platform for discovering and enrolling in fitness, nutrition, yoga, and coaching programs from top creators. Users can browse creator profiles, explore programs, track progress on a personal dashboard, and manage their fitness journey — all in one place.",
+  "features": [
+    "Homepage with featured creators, category grid, testimonials, and CTAs",
+    "Explore page with tabbed creators/programs, search, sort, and category filters",
+    "Creator profile pages with bio, programs, pricing tiers, and reviews",
+    "Program detail pages with curriculum, learning outcomes, enrollment, and reviews",
+    "Personal dashboard with progress metrics, upcoming sessions, and activity feed",
+    "Sign in and sign up flows with Internet Identity"
+  ],
+  "category": "fitness",
+  "tags": [
+    "fitness",
+    "creators",
+    "coaching",
+    "yoga",
+    "nutrition",
+    "programs",
+    "dark-theme",
+    "dashboard"
+  ],
+  "last_updated": "2026-04-09T09:29:59.761Z"
+}
